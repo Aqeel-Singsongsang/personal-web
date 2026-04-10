@@ -142,7 +142,7 @@ export default function Home() {
         <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))' }}>
           
           {/* Project 1 */}
-          <a href="https://github.com/Aqeel-Singsongsang/langlern-ai" target="_blank" rel="noreferrer" className="glass-panel" style={{ display: 'block', overflow: 'hidden', textDecoration: 'none', transition: 'transform 0.3s ease' }}>
+          <a href="https://github.com/Aqeel-Singsongsang/ai-chatbot-jap" target="_blank" rel="noreferrer" className="glass-panel" style={{ display: 'block', overflow: 'hidden', textDecoration: 'none', transition: 'transform 0.3s ease' }}>
             <div style={{ height: '200px', background: 'linear-gradient(45deg, #091221, #1a2942)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <BrainCircuit size={64} color="var(--accent-cyan)" opacity={0.5} />
             </div>
