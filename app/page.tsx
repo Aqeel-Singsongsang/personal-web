@@ -142,7 +142,7 @@ export default function Home() {
         <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))' }}>
           
           {/* Project 1 */}
-          <a href="https://github.com/aqeelrayhan/langlern-ai" target="_blank" rel="noreferrer" className="glass-panel" style={{ display: 'block', overflow: 'hidden', textDecoration: 'none', transition: 'transform 0.3s ease' }}>
+          <a href="https://github.com/Aqeel-Singsongsang/langlern-ai" target="_blank" rel="noreferrer" className="glass-panel" style={{ display: 'block', overflow: 'hidden', textDecoration: 'none', transition: 'transform 0.3s ease' }}>
             <div style={{ height: '200px', background: 'linear-gradient(45deg, #091221, #1a2942)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <BrainCircuit size={64} color="var(--accent-cyan)" opacity={0.5} />
             </div>
@@ -190,7 +190,7 @@ export default function Home() {
             I'm currently looking for new opportunities as an AI Engineer or Fullstack Developer. My inbox is always open.
           </p>
           <div style={{ display: 'flex', gap: '1.5rem' }}>
-            <a href="https://github.com/aqeelrayhan" target="_blank" rel="noreferrer" className="outline-btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <a href="https://github.com/Aqeel-Singsongsang" target="_blank" rel="noreferrer" className="outline-btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
               <Github size={20} /> GitHub
             </a>
             <a href="https://linkedin.com/in/aqeelrayhan" target="_blank" rel="noreferrer" className="outline-btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
