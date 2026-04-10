@@ -148,14 +148,15 @@ export default function Home() {
             </div>
             <div style={{ padding: '2rem' }}>
               <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem', color: '#fff' }}>Japanese Learning AI Chatbot</h3>
-              <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>
-                An intelligent language learning assistant powered by Llama 3.3 70B via Groq API. Built with FastAPI backend and a Next.js frontend with dynamic text/voice support.
+              <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem', lineHeight: '1.6' }}>
+                A highly interactive language learning assistant powered by <strong>Llama 3.3 70B</strong> and <strong>Whisper</strong> via the <strong>Groq API</strong>. It features near-instantaneous Voice-to-Text processing, dynamic AI persona switching, context-aware translation modes, and persistent conversation memory using SQL databases. Architected with a robust <strong>FastAPI</strong> backend and a seamless <strong>Next.js</strong> glassmorphism UI.
               </p>
               <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
                 <span style={{ fontSize: '0.8rem', color: 'var(--accent-cyan)' }}>#Next.js</span>
                 <span style={{ fontSize: '0.8rem', color: 'var(--accent-cyan)' }}>#FastAPI</span>
+                <span style={{ fontSize: '0.8rem', color: 'var(--accent-cyan)' }}>#Whisper</span>
                 <span style={{ fontSize: '0.8rem', color: 'var(--accent-cyan)' }}>#Llama3</span>
-                <span style={{ fontSize: '0.8rem', color: 'var(--accent-cyan)' }}>#LLM</span>
+                <span style={{ fontSize: '0.8rem', color: 'var(--accent-cyan)' }}>#GroqAPI</span>
               </div>
             </div>
           </a>
